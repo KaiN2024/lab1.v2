@@ -1,0 +1,8 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(538,5): warning MSB8028: промежуточный каталог (x64\Debug\) содержит файлы, которые используются совместно с другим проектом (shablon.vcxproj).  Это может привести к ошибкам очистки и перестроения.
+  lab1.cpp
+D:\3курс\Grafika\lab1\shablon\lab1.cpp(41,19): warning C4305: аргумент: усечение из "double" в "GLfloat"
+D:\3курс\Grafika\lab1\shablon\lab1.cpp(44,26): warning C4305: аргумент: усечение из "double" в "GLfloat"
+D:\3курс\Grafika\lab1\shablon\lab1.cpp(45,25): warning C4305: аргумент: усечение из "double" в "GLfloat"
+D:\3курс\Grafika\lab1\shablon\lab1.cpp(46,25): warning C4305: аргумент: усечение из "double" в "GLfloat"
+D:\3курс\Grafika\lab1\shablon\lab1.cpp(47,26): warning C4305: аргумент: усечение из "double" в "GLfloat"
+  shablon.vcxproj -> D:\3курс\Grafika\lab1\x64\Debug\lab1.exe
